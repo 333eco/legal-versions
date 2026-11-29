@@ -197,6 +197,16 @@
           "operator": null,
           "firstServed": "2026-11-26",
           "review": null
+        },
+        {
+          "id": "2026-11-29-43af72",
+          "dateLine": "Draft of 29 November 2026.",
+          "date": "2026-11-29",
+          "sha256": "43af72b67e7e91cbbbfd54e93a10c6ea58aa30fcdcb5f76ff255d11e66cf401c",
+          "path": "legal.333.eco/privacy/2026-11-29-43af72.md",
+          "operator": null,
+          "firstServed": "2026-11-29",
+          "review": null
         }
       ]
     },
@@ -924,6 +934,16 @@
           "path": "origin.333.eco/privacy/2026-11-28-123ae7.md",
           "operator": null,
           "firstServed": "2026-11-28",
+          "review": null
+        },
+        {
+          "id": "2026-11-29-c98263",
+          "dateLine": "Draft of 29 November 2026.",
+          "date": "2026-11-29",
+          "sha256": "c98263e86efd988b982000a59c074870fc517cd8b662472cf66cb046ef986a3e",
+          "path": "origin.333.eco/privacy/2026-11-29-c98263.md",
+          "operator": null,
+          "firstServed": "2026-11-29",
           "review": null
         }
       ]
