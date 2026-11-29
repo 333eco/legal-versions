@@ -487,6 +487,16 @@
           "operator": null,
           "firstServed": "2026-11-28",
           "review": null
+        },
+        {
+          "id": "2026-11-28-38d7f2",
+          "dateLine": "Draft of 28 November 2026.",
+          "date": "2026-11-28",
+          "sha256": "38d7f21bc882022870f76ea657c5535d44423d1f26870c1006c1469aa6132682",
+          "path": "operators/2026-11-28-38d7f2.md",
+          "operator": null,
+          "firstServed": "2026-11-28",
+          "review": null
         }
       ]
     },
@@ -720,6 +730,492 @@
           "date": "2026-11-28",
           "sha256": "983a429acc6e76d08b28c8ceef3583fdf0352fdf1e29f3f8f123f1a98c3c701a",
           "path": "legal.333.eco/terms/2026-11-28-983a42.md",
+          "operator": null,
+          "firstServed": "2026-11-28",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "sayyourname.app",
+      "body": "Factory 333™",
+      "doc": "terms",
+      "title": "Terms of use",
+      "versions": [
+        {
+          "id": "2026-11-28-1b4d43",
+          "dateLine": "Draft of 28 November 2026.",
+          "date": "2026-11-28",
+          "sha256": "1b4d43ffde01b41f6a53bd474da90a6f2b88b3e23f22c0be66b4f638711a58c1",
+          "path": "sayyourname.app/terms/2026-11-28-1b4d43.md",
+          "operator": "Factory 333™",
+          "firstServed": "2026-11-28",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "missaquarius.org",
+      "body": "Miss Aquarius℠",
+      "doc": "terms",
+      "title": "Terms of use",
+      "versions": [
+        {
+          "id": "2026-11-28-8ea165",
+          "dateLine": "Draft of 28 November 2026.",
+          "date": "2026-11-28",
+          "sha256": "8ea1659140c92a2f9188275e57332c8bf15369ccaf19c26aca83bfd298d0df52",
+          "path": "missaquarius.org/terms/2026-11-28-8ea165.md",
+          "operator": null,
+          "firstServed": "2026-11-28",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "missaquarius.com",
+      "body": "Miss Aquarius℠",
+      "doc": "terms",
+      "title": "Terms of use",
+      "versions": [
+        {
+          "id": "2026-11-28-51afe1",
+          "dateLine": "Draft of 28 November 2026.",
+          "date": "2026-11-28",
+          "sha256": "51afe133faf4f597548b02fecd06d753c6d663ee7c0ec293c307476abeeaf638",
+          "path": "missaquarius.com/terms/2026-11-28-51afe1.md",
+          "operator": null,
+          "firstServed": "2026-11-28",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "login.333.eco",
+      "body": "333.eco · shared services",
+      "doc": "terms",
+      "title": "Terms of use",
+      "versions": [
+        {
+          "id": "2026-11-28-fa6797",
+          "dateLine": "Draft of 28 November 2026.",
+          "date": "2026-11-28",
+          "sha256": "fa6797d87ef5dba4f9806a16276d004c1d3aab9a83c79f2d80a4ee2881232021",
+          "path": "login.333.eco/terms/2026-11-28-fa6797.md",
+          "operator": null,
+          "firstServed": "2026-11-28",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "login.333.eco",
+      "body": "333.eco · shared services",
+      "doc": "privacy",
+      "title": "Privacy policy",
+      "versions": [
+        {
+          "id": "2026-11-28-d07de7",
+          "dateLine": "Draft of 28 November 2026.",
+          "date": "2026-11-28",
+          "sha256": "d07de787155f64b73294fa4d9dcb7d1d89da1bda7b23bba6f3b133e6ad1b22a2",
+          "path": "login.333.eco/privacy/2026-11-28-d07de7.md",
+          "operator": null,
+          "firstServed": "2026-11-28",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "sign.333.eco",
+      "body": "333.eco · shared services",
+      "doc": "terms",
+      "title": "Terms of use",
+      "versions": [
+        {
+          "id": "2026-11-28-1f52ae",
+          "dateLine": "Draft of 28 November 2026.",
+          "date": "2026-11-28",
+          "sha256": "1f52aeb8d0fdbb0b518d647d2ac091fb1e683180779a87c2b97fde9d828ef195",
+          "path": "sign.333.eco/terms/2026-11-28-1f52ae.md",
+          "operator": null,
+          "firstServed": "2026-11-28",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "sign.333.eco",
+      "body": "333.eco · shared services",
+      "doc": "privacy",
+      "title": "Privacy policy",
+      "versions": [
+        {
+          "id": "2026-11-28-2aa799",
+          "dateLine": "Draft of 28 November 2026.",
+          "date": "2026-11-28",
+          "sha256": "2aa799a95d62475235cb90c5bbd6cb0271099db7b9fd6dca32d18f6d71e13d82",
+          "path": "sign.333.eco/privacy/2026-11-28-2aa799.md",
+          "operator": null,
+          "firstServed": "2026-11-28",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "origin.333.eco",
+      "body": "333.eco · shared services",
+      "doc": "terms",
+      "title": "Terms of use",
+      "versions": [
+        {
+          "id": "2026-11-28-e372a9",
+          "dateLine": "Draft of 28 November 2026.",
+          "date": "2026-11-28",
+          "sha256": "e372a988545a4a396c349f3fb9582026dd5a14ee3fa72b9756b40c92aa06b687",
+          "path": "origin.333.eco/terms/2026-11-28-e372a9.md",
+          "operator": null,
+          "firstServed": "2026-11-28",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "origin.333.eco",
+      "body": "333.eco · shared services",
+      "doc": "privacy",
+      "title": "Privacy policy",
+      "versions": [
+        {
+          "id": "2026-11-28-123ae7",
+          "dateLine": "Draft of 28 November 2026.",
+          "date": "2026-11-28",
+          "sha256": "123ae7c68498f40c9f411c7633cf13c0a62666cea748a282b2f770a77acaaec9",
+          "path": "origin.333.eco/privacy/2026-11-28-123ae7.md",
+          "operator": null,
+          "firstServed": "2026-11-28",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "explorer.333.eco",
+      "body": "333.eco · shared services",
+      "doc": "terms",
+      "title": "Terms of use",
+      "versions": [
+        {
+          "id": "2026-11-28-f9706e",
+          "dateLine": "Draft of 28 November 2026.",
+          "date": "2026-11-28",
+          "sha256": "f9706e4c2775360bc7c3ba30ba3d052487ab80dfc777b534beee98c2cd350aaa",
+          "path": "explorer.333.eco/terms/2026-11-28-f9706e.md",
+          "operator": null,
+          "firstServed": "2026-11-28",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "explorer.333.eco",
+      "body": "333.eco · shared services",
+      "doc": "privacy",
+      "title": "Privacy policy",
+      "versions": [
+        {
+          "id": "2026-11-28-80f87f",
+          "dateLine": "Draft of 28 November 2026.",
+          "date": "2026-11-28",
+          "sha256": "80f87f9e0c2a4d0468130e8812fcfe11ecf3f8e2c6a2bc3d3617f298ec22fc47",
+          "path": "explorer.333.eco/privacy/2026-11-28-80f87f.md",
+          "operator": null,
+          "firstServed": "2026-11-28",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "brand.333.eco",
+      "body": "333.eco · shared services",
+      "doc": "terms",
+      "title": "Terms of use",
+      "versions": [
+        {
+          "id": "2026-11-28-00802c",
+          "dateLine": "Draft of 28 November 2026.",
+          "date": "2026-11-28",
+          "sha256": "00802cd3922b537a33e7a9a6d5eb88e3249fcb6be9f2807785e2a7c75d3a1bcf",
+          "path": "brand.333.eco/terms/2026-11-28-00802c.md",
+          "operator": null,
+          "firstServed": "2026-11-28",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "brand.333.eco",
+      "body": "333.eco · shared services",
+      "doc": "privacy",
+      "title": "Privacy policy",
+      "versions": [
+        {
+          "id": "2026-11-28-4619a4",
+          "dateLine": "Draft of 28 November 2026.",
+          "date": "2026-11-28",
+          "sha256": "4619a4a9c1f5405651fdf09ddae09b7fcb22c3e668dcef2078d8b6e83d4628ac",
+          "path": "brand.333.eco/privacy/2026-11-28-4619a4.md",
+          "operator": null,
+          "firstServed": "2026-11-28",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "heartbank.org",
+      "body": "HeartBank®",
+      "doc": "terms",
+      "title": "Terms of use",
+      "versions": [
+        {
+          "id": "2026-11-28-7b1ac6",
+          "dateLine": "Draft of 28 November 2026.",
+          "date": "2026-11-28",
+          "sha256": "7b1ac6de8547046cde7c6fc82bb44de928a3700d6bd36c7b196feb5ebb7e429b",
+          "path": "heartbank.org/terms/2026-11-28-7b1ac6.md",
+          "operator": null,
+          "firstServed": "2026-11-28",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "heartbank.org",
+      "body": "HeartBank®",
+      "doc": "privacy",
+      "title": "Privacy policy",
+      "versions": [
+        {
+          "id": "2026-11-28-f11f98",
+          "dateLine": "Draft of 28 November 2026.",
+          "date": "2026-11-28",
+          "sha256": "f11f98e13836f5da950b7c51bcba12afa69c3c34cb642b645f649ae9629273a8",
+          "path": "heartbank.org/privacy/2026-11-28-f11f98.md",
+          "operator": null,
+          "firstServed": "2026-11-28",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "heartbank.ceo",
+      "body": "HeartBank®",
+      "doc": "terms",
+      "title": "Terms of use",
+      "versions": [
+        {
+          "id": "2026-11-28-9b57ac",
+          "dateLine": "Draft of 28 November 2026.",
+          "date": "2026-11-28",
+          "sha256": "9b57acfd0364d14611890a3e0fcc28f7adcb16ab815ac3b9864158880e02acf2",
+          "path": "heartbank.ceo/terms/2026-11-28-9b57ac.md",
+          "operator": null,
+          "firstServed": "2026-11-28",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "heartbank.ceo",
+      "body": "HeartBank®",
+      "doc": "privacy",
+      "title": "Privacy policy",
+      "versions": [
+        {
+          "id": "2026-11-28-299918",
+          "dateLine": "Draft of 28 November 2026.",
+          "date": "2026-11-28",
+          "sha256": "299918f1a803519992fc13574f4af90a36d8daa985cae3e7ce1d363ba6ec1497",
+          "path": "heartbank.ceo/privacy/2026-11-28-299918.md",
+          "operator": null,
+          "firstServed": "2026-11-28",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "heartbank.net",
+      "body": "HeartBank®",
+      "doc": "terms",
+      "title": "Terms of use",
+      "versions": [
+        {
+          "id": "2026-11-28-6e4e21",
+          "dateLine": "Draft of 28 November 2026.",
+          "date": "2026-11-28",
+          "sha256": "6e4e2188e4d3ab4960ce8daf739c1f9f1fd4b456658900ec7a857146ed0e5290",
+          "path": "heartbank.net/terms/2026-11-28-6e4e21.md",
+          "operator": null,
+          "firstServed": "2026-11-28",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "heartbank.net",
+      "body": "HeartBank®",
+      "doc": "privacy",
+      "title": "Privacy policy",
+      "versions": [
+        {
+          "id": "2026-11-28-53f17a",
+          "dateLine": "Draft of 28 November 2026.",
+          "date": "2026-11-28",
+          "sha256": "53f17ad80226f26d51cced176e7fb4a5b2ab66bb7b224574c5c3978cdb07e1a9",
+          "path": "heartbank.net/privacy/2026-11-28-53f17a.md",
+          "operator": null,
+          "firstServed": "2026-11-28",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "thonly.org",
+      "body": "THonly™",
+      "doc": "terms",
+      "title": "Terms of use",
+      "versions": [
+        {
+          "id": "2026-11-28-d737b4",
+          "dateLine": "Draft of 28 November 2026.",
+          "date": "2026-11-28",
+          "sha256": "d737b4b5e74e4ac35c63309b911622613ac756023ed8cac05a7bb4198b56e811",
+          "path": "thonly.org/terms/2026-11-28-d737b4.md",
+          "operator": null,
+          "firstServed": "2026-11-28",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "thonly.org",
+      "body": "THonly™",
+      "doc": "privacy",
+      "title": "Privacy policy",
+      "versions": [
+        {
+          "id": "2026-11-28-cb077e",
+          "dateLine": "Draft of 28 November 2026.",
+          "date": "2026-11-28",
+          "sha256": "cb077e3f2e28fc3b5ecc69ea947cc6f4569e1effc51cc7685cc6f9e5e4ff0342",
+          "path": "thonly.org/privacy/2026-11-28-cb077e.md",
+          "operator": null,
+          "firstServed": "2026-11-28",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "book.thonly.org",
+      "body": "THonly™",
+      "doc": "terms",
+      "title": "Terms of use",
+      "versions": [
+        {
+          "id": "2026-11-28-7195f7",
+          "dateLine": "Draft of 28 November 2026.",
+          "date": "2026-11-28",
+          "sha256": "7195f73790eb6b91464d1e95e0c59e92c953d4abc7ca92326036edd94994651d",
+          "path": "book.thonly.org/terms/2026-11-28-7195f7.md",
+          "operator": null,
+          "firstServed": "2026-11-28",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "book.thonly.org",
+      "body": "THonly™",
+      "doc": "privacy",
+      "title": "Privacy policy",
+      "versions": [
+        {
+          "id": "2026-11-28-d8e1b6",
+          "dateLine": "Draft of 28 November 2026.",
+          "date": "2026-11-28",
+          "sha256": "d8e1b65fd3287c0497952dedc35163b5101edfb92f690f41aa215a508305bc67",
+          "path": "book.thonly.org/privacy/2026-11-28-d8e1b6.md",
+          "operator": null,
+          "firstServed": "2026-11-28",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "seysays.org",
+      "body": "Factory 333™",
+      "doc": "terms",
+      "title": "Terms of use",
+      "versions": [
+        {
+          "id": "2026-11-28-d2667c",
+          "dateLine": "Draft of 28 November 2026.",
+          "date": "2026-11-28",
+          "sha256": "d2667c0f7d34bd77f840c6d238addeed96888166abb6fd9c27bf3f436e0cec75",
+          "path": "seysays.org/terms/2026-11-28-d2667c.md",
+          "operator": null,
+          "firstServed": "2026-11-28",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "seysays.org",
+      "body": "Factory 333™",
+      "doc": "privacy",
+      "title": "Privacy policy",
+      "versions": [
+        {
+          "id": "2026-11-28-783ac3",
+          "dateLine": "Draft of 28 November 2026.",
+          "date": "2026-11-28",
+          "sha256": "783ac34cdd5036a920b1f69e4fe15278a9ace09596f4466224386c698d31c79b",
+          "path": "seysays.org/privacy/2026-11-28-783ac3.md",
+          "operator": null,
+          "firstServed": "2026-11-28",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "playsey.app",
+      "body": "Factory 333™",
+      "doc": "terms",
+      "title": "Terms of use",
+      "versions": [
+        {
+          "id": "2026-11-28-9fbfb2",
+          "dateLine": "Draft of 28 November 2026.",
+          "date": "2026-11-28",
+          "sha256": "9fbfb2cd39f8df06bd96b6acbffbffbaade78b1165d6dcb0376053d37d0d26b6",
+          "path": "playsey.app/terms/2026-11-28-9fbfb2.md",
+          "operator": null,
+          "firstServed": "2026-11-28",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "playsey.app",
+      "body": "Factory 333™",
+      "doc": "privacy",
+      "title": "Privacy policy",
+      "versions": [
+        {
+          "id": "2026-11-28-489dd4",
+          "dateLine": "Draft of 28 November 2026.",
+          "date": "2026-11-28",
+          "sha256": "489dd49988f14f9197eb08e378f4a43ac33ec7acdc01cd1c8fab623283cf05b5",
+          "path": "playsey.app/privacy/2026-11-28-489dd4.md",
           "operator": null,
           "firstServed": "2026-11-28",
           "review": null
