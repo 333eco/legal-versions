@@ -101,6 +101,16 @@
           "operator": "Lucky Fate LLC",
           "firstServed": "2026-11-26",
           "review": null
+        },
+        {
+          "id": "2026-11-29-9e5712",
+          "dateLine": "Draft of 29 November 2026.",
+          "date": "2026-11-29",
+          "sha256": "9e57125d55cf1d7e0329f04a6ed2c0bcd4c9d7f617c4dc066d6493b4a3c593ab",
+          "path": "developers.333.eco/terms/2026-11-29-9e5712.md",
+          "operator": "Lucky Fate LLC",
+          "firstServed": "2026-11-29",
+          "review": null
         }
       ]
     },
@@ -814,6 +824,16 @@
           "path": "login.333.eco/terms/2026-11-28-fa6797.md",
           "operator": null,
           "firstServed": "2026-11-28",
+          "review": null
+        },
+        {
+          "id": "2026-11-29-7af301",
+          "dateLine": "Draft of 29 November 2026.",
+          "date": "2026-11-29",
+          "sha256": "7af3017ba7254b88fb3e1f9ce7e7afbdcd48bc8e2166332ab8fda3b48eea7090",
+          "path": "login.333.eco/terms/2026-11-29-7af301.md",
+          "operator": null,
+          "firstServed": "2026-11-29",
           "review": null
         }
       ]
