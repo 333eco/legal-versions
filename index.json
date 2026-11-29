@@ -149,6 +149,16 @@
           "operator": "Lucky Fate LLC",
           "firstServed": "2026-11-27",
           "review": null
+        },
+        {
+          "id": "2026-11-28-7cda8f",
+          "dateLine": "Draft of 28 November 2026.",
+          "date": "2026-11-28",
+          "sha256": "7cda8f69fed0f666cd8485784ed22867ec86cabf948787a4b34dfa1e45323f6b",
+          "path": "developers.333.eco/privacy/2026-11-28-7cda8f.md",
+          "operator": "Lucky Fate LLC",
+          "firstServed": "2026-11-28",
+          "review": null
         }
       ]
     },
@@ -694,6 +704,24 @@
           "path": "b.333.eco/privacy/2026-11-23-201c19.md",
           "operator": null,
           "firstServed": "2026-11-27",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "legal.333.eco",
+      "body": "333.eco · shared services",
+      "doc": "terms",
+      "title": "Terms of use",
+      "versions": [
+        {
+          "id": "2026-11-28-983a42",
+          "dateLine": "Draft of 28 November 2026.",
+          "date": "2026-11-28",
+          "sha256": "983a429acc6e76d08b28c8ceef3583fdf0352fdf1e29f3f8f123f1a98c3c701a",
+          "path": "legal.333.eco/terms/2026-11-28-983a42.md",
+          "operator": null,
+          "firstServed": "2026-11-28",
           "review": null
         }
       ]
