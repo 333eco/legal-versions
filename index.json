@@ -1221,6 +1221,42 @@
           "review": null
         }
       ]
+    },
+    {
+      "host": "billing.thonly.com",
+      "body": "THonly™",
+      "doc": "terms",
+      "title": "Terms of use",
+      "versions": [
+        {
+          "id": "2026-11-28-77502f",
+          "dateLine": "Draft of 28 November 2026.",
+          "date": "2026-11-28",
+          "sha256": "77502fdb61f27b209078cb6a566202eb3f7b4a5ecad950d55de00148352a9cdc",
+          "path": "billing.thonly.com/terms/2026-11-28-77502f.md",
+          "operator": "Lucky Fate LLC",
+          "firstServed": "2026-11-28",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "billing.thonly.com",
+      "body": "THonly™",
+      "doc": "privacy",
+      "title": "Privacy policy",
+      "versions": [
+        {
+          "id": "2026-11-28-6e8397",
+          "dateLine": "Draft of 28 November 2026.",
+          "date": "2026-11-28",
+          "sha256": "6e83975da01ac7722e8480097ad23d670ca18d722281d70eb48452e1decb5c0e",
+          "path": "billing.thonly.com/privacy/2026-11-28-6e8397.md",
+          "operator": "Lucky Fate LLC",
+          "firstServed": "2026-11-28",
+          "review": null
+        }
+      ]
     }
   ]
 }
