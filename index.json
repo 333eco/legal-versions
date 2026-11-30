@@ -873,6 +873,16 @@
           "operator": null,
           "firstServed": "2026-11-30",
           "review": null
+        },
+        {
+          "id": "2026-11-30-7bb4d6",
+          "dateLine": "Draft of 30 November 2026.",
+          "date": "2026-11-30",
+          "sha256": "7bb4d61a3e10d8afd22b5c7e75324f5b9113794d1e4aba2e8eb93db908be05fc",
+          "path": "login.333.eco/privacy/2026-11-30-7bb4d6.md",
+          "operator": null,
+          "firstServed": "2026-11-30",
+          "review": null
         }
       ]
     },
@@ -1117,6 +1127,16 @@
           "operator": null,
           "firstServed": "2026-11-28",
           "review": null
+        },
+        {
+          "id": "2026-11-30-0ec381",
+          "dateLine": "Draft of 30 November 2026.",
+          "date": "2026-11-30",
+          "sha256": "0ec3811d1170fc8d808a9a0c05a6a2883e6bad5af57a6acd66791e674d0b236c",
+          "path": "heartbank.net/terms/2026-11-30-0ec381.md",
+          "operator": null,
+          "firstServed": "2026-11-30",
+          "review": null
         }
       ]
     },
@@ -1134,6 +1154,16 @@
           "path": "heartbank.net/privacy/2026-11-28-53f17a.md",
           "operator": null,
           "firstServed": "2026-11-28",
+          "review": null
+        },
+        {
+          "id": "2026-11-30-6c7f14",
+          "dateLine": "Draft of 30 November 2026.",
+          "date": "2026-11-30",
+          "sha256": "6c7f14038baac74c9d1bd9a8d949bb76d93d32cefa442eb7b712d62c15916900",
+          "path": "heartbank.net/privacy/2026-11-30-6c7f14.md",
+          "operator": null,
+          "firstServed": "2026-11-30",
           "review": null
         }
       ]
