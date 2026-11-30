@@ -883,6 +883,16 @@
           "operator": null,
           "firstServed": "2026-11-30",
           "review": null
+        },
+        {
+          "id": "2026-11-30-f81527",
+          "dateLine": "Draft of 30 November 2026.",
+          "date": "2026-11-30",
+          "sha256": "f815276101f8f198ff6f19b974d4816decb240b5da11fad54ba65a0f015467b5",
+          "path": "login.333.eco/privacy/2026-11-30-f81527.md",
+          "operator": null,
+          "firstServed": "2026-11-30",
+          "review": null
         }
       ]
     },
