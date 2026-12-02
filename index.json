@@ -265,6 +265,16 @@
           "operator": null,
           "firstServed": "2026-11-26",
           "review": null
+        },
+        {
+          "id": "2026-11-30-b2fe9d",
+          "dateLine": "Draft of 30 November 2026.",
+          "date": "2026-11-30",
+          "sha256": "b2fe9d0e7143200d4347e41bf472c630e94d43f9380121d87d315cd11eff4dca",
+          "path": "storage.333.eco/terms/2026-11-30-b2fe9d.md",
+          "operator": "Lucky Fate LLC",
+          "firstServed": "2026-12-01",
+          "review": null
         }
       ]
     },
@@ -292,6 +302,16 @@
           "path": "storage.333.eco/privacy/2026-11-26-6a5fbc.md",
           "operator": null,
           "firstServed": "2026-11-26",
+          "review": null
+        },
+        {
+          "id": "2026-11-30-7efcda",
+          "dateLine": "Draft of 30 November 2026.",
+          "date": "2026-11-30",
+          "sha256": "7efcda1306d528b940021030761641624ed8bffa382092a649825968b63904d8",
+          "path": "storage.333.eco/privacy/2026-11-30-7efcda.md",
+          "operator": "Lucky Fate LLC",
+          "firstServed": "2026-12-01",
           "review": null
         }
       ]
@@ -349,6 +369,16 @@
           "operator": null,
           "firstServed": "2026-11-26",
           "review": null
+        },
+        {
+          "id": "2026-11-30-1db536",
+          "dateLine": "Draft of 30 November 2026.",
+          "date": "2026-11-30",
+          "sha256": "1db536f52b88b04bc0033f65c6d488955af7bc0e83dbed0a6feef9e9cd9382be",
+          "path": "storage.333.eco/copyright/2026-11-30-1db536.md",
+          "operator": "Lucky Fate LLC",
+          "firstServed": "2026-12-01",
+          "review": null
         }
       ]
     },
@@ -405,6 +435,16 @@
           "operator": null,
           "firstServed": "2026-11-26",
           "review": null
+        },
+        {
+          "id": "2026-11-30-e4d931",
+          "dateLine": "Draft of 30 November 2026.",
+          "date": "2026-11-30",
+          "sha256": "e4d931fda58e3936d390118110d3924076225083c61ed0319b72eee92df1f4a6",
+          "path": "missaquarius.org/privacy/2026-11-30-e4d931.md",
+          "operator": "Thon Ly",
+          "firstServed": "2026-12-01",
+          "review": null
         }
       ]
     },
@@ -432,6 +472,16 @@
           "path": "missaquarius.com/privacy/2026-11-26-684844.md",
           "operator": null,
           "firstServed": "2026-11-26",
+          "review": null
+        },
+        {
+          "id": "2026-11-30-9cb8f6",
+          "dateLine": "Draft of 30 November 2026.",
+          "date": "2026-11-30",
+          "sha256": "9cb8f69c6fdf0b06eab80f36b99511ac5f253975e2f1d8569f61d6f3e7efb098",
+          "path": "missaquarius.com/privacy/2026-11-30-9cb8f6.md",
+          "operator": "Thon Ly",
+          "firstServed": "2026-12-01",
           "review": null
         }
       ]
@@ -566,6 +616,16 @@
           "path": "operators/2026-11-30-686236.md",
           "operator": null,
           "firstServed": "2026-11-30",
+          "review": null
+        },
+        {
+          "id": "2026-11-30-01f365",
+          "dateLine": "Draft of 30 November 2026.",
+          "date": "2026-11-30",
+          "sha256": "01f36545dbdeddc791180c9052eb680fc40ac17c6494fa103b795591ed8d7f3e",
+          "path": "operators/2026-11-30-01f365.md",
+          "operator": null,
+          "firstServed": "2026-12-01",
           "review": null
         }
       ]
@@ -899,6 +959,16 @@
           "operator": null,
           "firstServed": "2026-11-28",
           "review": null
+        },
+        {
+          "id": "2026-11-30-cf8279",
+          "dateLine": "Draft of 30 November 2026.",
+          "date": "2026-11-30",
+          "sha256": "cf82790e9af8da3ae2b46b2d979b3fc181e27261fd3e3bb90884e05b155b0cc3",
+          "path": "missaquarius.org/terms/2026-11-30-cf8279.md",
+          "operator": "Thon Ly",
+          "firstServed": "2026-12-01",
+          "review": null
         }
       ]
     },
@@ -916,6 +986,16 @@
           "path": "missaquarius.com/terms/2026-11-28-51afe1.md",
           "operator": null,
           "firstServed": "2026-11-28",
+          "review": null
+        },
+        {
+          "id": "2026-11-30-871ebf",
+          "dateLine": "Draft of 30 November 2026.",
+          "date": "2026-11-30",
+          "sha256": "871ebf9aa01df35b6474b7daaf245725f5d95daed101124fc4f31e26d28d756b",
+          "path": "missaquarius.com/terms/2026-11-30-871ebf.md",
+          "operator": "Thon Ly",
+          "firstServed": "2026-12-01",
           "review": null
         }
       ]
@@ -1245,6 +1325,16 @@
           "operator": null,
           "firstServed": "2026-11-28",
           "review": null
+        },
+        {
+          "id": "2026-11-30-5a5b32",
+          "dateLine": "Draft of 30 November 2026.",
+          "date": "2026-11-30",
+          "sha256": "5a5b32327b2763b8de09dbccca591a0e2ed1b644f892c8933c2670f9c0c36a8c",
+          "path": "heartbank.org/terms/2026-11-30-5a5b32.md",
+          "operator": "Nhia Kou LLC",
+          "firstServed": "2026-12-01",
+          "review": null
         }
       ]
     },
@@ -1262,6 +1352,16 @@
           "path": "heartbank.org/privacy/2026-11-28-f11f98.md",
           "operator": null,
           "firstServed": "2026-11-28",
+          "review": null
+        },
+        {
+          "id": "2026-11-30-dd0677",
+          "dateLine": "Draft of 30 November 2026.",
+          "date": "2026-11-30",
+          "sha256": "dd0677e9423619915cef396cffd5fcefde7394b3c4bb2493eeb91bbb4f1f7ca5",
+          "path": "heartbank.org/privacy/2026-11-30-dd0677.md",
+          "operator": "Nhia Kou LLC",
+          "firstServed": "2026-12-01",
           "review": null
         }
       ]
@@ -1281,6 +1381,16 @@
           "operator": null,
           "firstServed": "2026-11-28",
           "review": null
+        },
+        {
+          "id": "2026-11-30-709207",
+          "dateLine": "Draft of 30 November 2026.",
+          "date": "2026-11-30",
+          "sha256": "70920799a118b9edde849fbb3ade67f1100221c8befa9870c5831b6a9cfe1624",
+          "path": "heartbank.ceo/terms/2026-11-30-709207.md",
+          "operator": "Nhia Kou LLC",
+          "firstServed": "2026-12-01",
+          "review": null
         }
       ]
     },
@@ -1298,6 +1408,16 @@
           "path": "heartbank.ceo/privacy/2026-11-28-299918.md",
           "operator": null,
           "firstServed": "2026-11-28",
+          "review": null
+        },
+        {
+          "id": "2026-11-30-cddfdf",
+          "dateLine": "Draft of 30 November 2026.",
+          "date": "2026-11-30",
+          "sha256": "cddfdfd0b5568438de319f11bc7687ba9a73c1b159649c573c741e2bad2a7b4c",
+          "path": "heartbank.ceo/privacy/2026-11-30-cddfdf.md",
+          "operator": "Nhia Kou LLC",
+          "firstServed": "2026-12-01",
           "review": null
         }
       ]
@@ -1327,6 +1447,16 @@
           "operator": null,
           "firstServed": "2026-11-30",
           "review": null
+        },
+        {
+          "id": "2026-11-30-6e7e31",
+          "dateLine": "Draft of 30 November 2026.",
+          "date": "2026-11-30",
+          "sha256": "6e7e311c2071230fc5e9a06b26afca5e9ce2aecc178c69bcc2ea6a25a0012c53",
+          "path": "heartbank.net/terms/2026-11-30-6e7e31.md",
+          "operator": "Nhia Kou LLC",
+          "firstServed": "2026-12-01",
+          "review": null
         }
       ]
     },
@@ -1355,6 +1485,16 @@
           "operator": null,
           "firstServed": "2026-11-30",
           "review": null
+        },
+        {
+          "id": "2026-11-30-0c7df4",
+          "dateLine": "Draft of 30 November 2026.",
+          "date": "2026-11-30",
+          "sha256": "0c7df4279abcae274d254681b6e0b2affaca9e4f9e267693839ff6495bf0da91",
+          "path": "heartbank.net/privacy/2026-11-30-0c7df4.md",
+          "operator": "Nhia Kou LLC",
+          "firstServed": "2026-12-01",
+          "review": null
         }
       ]
     },
@@ -1372,6 +1512,16 @@
           "path": "thonly.org/terms/2026-11-28-d737b4.md",
           "operator": null,
           "firstServed": "2026-11-28",
+          "review": null
+        },
+        {
+          "id": "2026-11-30-04bf53",
+          "dateLine": "Draft of 30 November 2026.",
+          "date": "2026-11-30",
+          "sha256": "04bf531fdfc4ee08041c4483a847937d068779f230eb7fb0e8d1fdf5fbef9dbd",
+          "path": "thonly.org/terms/2026-11-30-04bf53.md",
+          "operator": "Thon Ly",
+          "firstServed": "2026-12-01",
           "review": null
         }
       ]
@@ -1391,6 +1541,16 @@
           "operator": null,
           "firstServed": "2026-11-28",
           "review": null
+        },
+        {
+          "id": "2026-11-30-66cf4f",
+          "dateLine": "Draft of 30 November 2026.",
+          "date": "2026-11-30",
+          "sha256": "66cf4fa29b98be00e635c3ce02afa4ca4a1743d4e37908ee1440df359d868cff",
+          "path": "thonly.org/privacy/2026-11-30-66cf4f.md",
+          "operator": "Thon Ly",
+          "firstServed": "2026-12-01",
+          "review": null
         }
       ]
     },
@@ -1408,6 +1568,16 @@
           "path": "book.thonly.org/terms/2026-11-28-7195f7.md",
           "operator": null,
           "firstServed": "2026-11-28",
+          "review": null
+        },
+        {
+          "id": "2026-11-30-0a4aaf",
+          "dateLine": "Draft of 30 November 2026.",
+          "date": "2026-11-30",
+          "sha256": "0a4aaf36d79442b5db8502ee87a7c07278148e96c362b2000747101d3a777767",
+          "path": "book.thonly.org/terms/2026-11-30-0a4aaf.md",
+          "operator": "Thon Ly",
+          "firstServed": "2026-12-01",
           "review": null
         }
       ]
@@ -1427,6 +1597,16 @@
           "operator": null,
           "firstServed": "2026-11-28",
           "review": null
+        },
+        {
+          "id": "2026-11-30-e4021c",
+          "dateLine": "Draft of 30 November 2026.",
+          "date": "2026-11-30",
+          "sha256": "e4021c56991252115477eabe36b403d9328bf370d776ffd4d95b285fa5111552",
+          "path": "book.thonly.org/privacy/2026-11-30-e4021c.md",
+          "operator": "Thon Ly",
+          "firstServed": "2026-12-01",
+          "review": null
         }
       ]
     },
@@ -1444,6 +1624,16 @@
           "path": "seysays.org/terms/2026-11-28-d2667c.md",
           "operator": null,
           "firstServed": "2026-11-28",
+          "review": null
+        },
+        {
+          "id": "2026-11-30-88935e",
+          "dateLine": "Draft of 30 November 2026.",
+          "date": "2026-11-30",
+          "sha256": "88935e145919cdf4541661212dc0501406a141f5e4ae70825209907435ac6364",
+          "path": "seysays.org/terms/2026-11-30-88935e.md",
+          "operator": "Nhia Kou LLC",
+          "firstServed": "2026-12-01",
           "review": null
         }
       ]
@@ -1463,6 +1653,16 @@
           "operator": null,
           "firstServed": "2026-11-28",
           "review": null
+        },
+        {
+          "id": "2026-11-30-3c9e7b",
+          "dateLine": "Draft of 30 November 2026.",
+          "date": "2026-11-30",
+          "sha256": "3c9e7b24773ed62bd22e8f7f08b30c1242336e4a2114b593a4fbd7c328332dc3",
+          "path": "seysays.org/privacy/2026-11-30-3c9e7b.md",
+          "operator": "Nhia Kou LLC",
+          "firstServed": "2026-12-01",
+          "review": null
         }
       ]
     },
@@ -1481,6 +1681,16 @@
           "operator": null,
           "firstServed": "2026-11-28",
           "review": null
+        },
+        {
+          "id": "2026-11-30-0aed16",
+          "dateLine": "Draft of 30 November 2026.",
+          "date": "2026-11-30",
+          "sha256": "0aed161e5b1760bed9fb1c54622123830b1f1e9813b79657d5c43324be1f4b6b",
+          "path": "playsey.app/terms/2026-11-30-0aed16.md",
+          "operator": "Nhia Kou LLC",
+          "firstServed": "2026-12-01",
+          "review": null
         }
       ]
     },
@@ -1498,6 +1708,16 @@
           "path": "playsey.app/privacy/2026-11-28-489dd4.md",
           "operator": null,
           "firstServed": "2026-11-28",
+          "review": null
+        },
+        {
+          "id": "2026-11-30-74653c",
+          "dateLine": "Draft of 30 November 2026.",
+          "date": "2026-11-30",
+          "sha256": "74653cddca256d81727104e556f63caff37d77a7cfe42eefc83f228394653591",
+          "path": "playsey.app/privacy/2026-11-30-74653c.md",
+          "operator": "Nhia Kou LLC",
+          "firstServed": "2026-12-01",
           "review": null
         }
       ]
