@@ -627,6 +627,16 @@
           "operator": null,
           "firstServed": "2026-12-01",
           "review": null
+        },
+        {
+          "id": "2026-12-02-eb9468",
+          "dateLine": "Draft of 2 December 2026.",
+          "date": "2026-12-02",
+          "sha256": "eb9468a2fded1d3cfe9d4fe5f03b52f44a7a7cb010ee72a1584b98e2e1bcabec",
+          "path": "operators/2026-12-02-eb9468.md",
+          "operator": null,
+          "firstServed": "2026-12-02",
+          "review": null
         }
       ]
     },
@@ -2266,6 +2276,117 @@
           "operator": "Nhia Kou LLC",
           "list": "af9b89b84d2543d51635baaacaf3c18c12476d888740bd6db19d103d130f9327",
           "firstServed": "2026-11-30",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "siliconwat.com",
+      "body": "Silicon Wat ℠",
+      "doc": "privacy",
+      "title": "Privacy policy",
+      "versions": [
+        {
+          "id": "2026-12-02-fefe48",
+          "dateLine": "Draft of 2 December 2026.",
+          "date": "2026-12-02",
+          "sha256": "fefe48ac94ca7dabc95b7b5c15ed9a68a6dc095499234b554ea9da5dac0d05e3",
+          "path": "siliconwat.com/privacy/2026-12-02-fefe48.md",
+          "operator": "Thon Ly",
+          "firstServed": "2026-12-02",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "siliconwat.dev",
+      "body": "Silicon Wat ℠",
+      "doc": "privacy",
+      "title": "Privacy policy",
+      "versions": [
+        {
+          "id": "2026-12-02-9a9b33",
+          "dateLine": "Draft of 2 December 2026.",
+          "date": "2026-12-02",
+          "sha256": "9a9b337e7afff63242ed731a64a834879cda6dadda446bd260a41ac7e90ad8e1",
+          "path": "siliconwat.dev/privacy/2026-12-02-9a9b33.md",
+          "operator": "Thon Ly",
+          "firstServed": "2026-12-02",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "siliconwat.org",
+      "body": "Silicon Wat ℠",
+      "doc": "privacy",
+      "title": "Privacy policy",
+      "versions": [
+        {
+          "id": "2026-12-02-8b25b7",
+          "dateLine": "Draft of 2 December 2026.",
+          "date": "2026-12-02",
+          "sha256": "8b25b718e1f630e055e085c5d18c3f98e8dd68d0f184ebe2357556cbf9dcae55",
+          "path": "siliconwat.org/privacy/2026-12-02-8b25b7.md",
+          "operator": "Thon Ly",
+          "firstServed": "2026-12-02",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "siliconwat.com",
+      "body": "Silicon Wat ℠",
+      "doc": "outside-companies",
+      "title": "Outside companies",
+      "versions": [
+        {
+          "id": "2026-12-02-bc99fa",
+          "dateLine": "Draft of 2 December 2026.",
+          "date": "2026-12-02",
+          "sha256": "bc99fae7818701a520072e6073ba086c1cba479cf845b2ec7c944c5e0ab9049d",
+          "path": "siliconwat.com/outside-companies/2026-12-02-bc99fa.md",
+          "operator": "Thon Ly",
+          "list": "ac51a07ddda1dec17eaab43f6ecae5ae3c7e84acee19d0b0471ad5f671e52e6a",
+          "firstServed": "2026-12-02",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "siliconwat.dev",
+      "body": "Silicon Wat ℠",
+      "doc": "outside-companies",
+      "title": "Outside companies",
+      "versions": [
+        {
+          "id": "2026-12-02-d4bd98",
+          "dateLine": "Draft of 2 December 2026.",
+          "date": "2026-12-02",
+          "sha256": "d4bd98c71a7061c836122ad70a42ddf87989d8e828cca8062f1702f1d0cc915b",
+          "path": "siliconwat.dev/outside-companies/2026-12-02-d4bd98.md",
+          "operator": "Thon Ly",
+          "list": "06c7a94699349aa5d8aaf4c7cfb954bb0e9d1f4c82bc0ca3b59f986f3caac59e",
+          "firstServed": "2026-12-02",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "siliconwat.org",
+      "body": "Silicon Wat ℠",
+      "doc": "outside-companies",
+      "title": "Outside companies",
+      "versions": [
+        {
+          "id": "2026-12-02-de4599",
+          "dateLine": "Draft of 2 December 2026.",
+          "date": "2026-12-02",
+          "sha256": "de45998dd0627e99d03140d3409b5d3763bf650986adfc0ed02b14a6316a5cd2",
+          "path": "siliconwat.org/outside-companies/2026-12-02-de4599.md",
+          "operator": "Thon Ly",
+          "list": "f48259cb9b5fd2213cdaeb377f2c68c90702e75bd436ab74b018df4264b9744b",
+          "firstServed": "2026-12-02",
           "review": null
         }
       ]
