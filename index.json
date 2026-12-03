@@ -2288,6 +2288,16 @@
           "operator": "Nhia Kou LLC",
           "firstServed": "2026-12-01",
           "review": null
+        },
+        {
+          "id": "2026-12-03-65b9db",
+          "dateLine": "Draft of 3 December 2026.",
+          "date": "2026-12-03",
+          "sha256": "65b9dbcbaaa58f1e1f15d2bee17676e6873757014180b2129962e41781362fb5",
+          "path": "humankind.333.eco/privacy/2026-12-03-65b9db.md",
+          "operator": "Nhia Kou LLC",
+          "firstServed": "2026-12-03",
+          "review": null
         }
       ]
     },
@@ -2306,6 +2316,17 @@
           "operator": "Nhia Kou LLC",
           "list": "af9b89b84d2543d51635baaacaf3c18c12476d888740bd6db19d103d130f9327",
           "firstServed": "2026-11-30",
+          "review": null
+        },
+        {
+          "id": "2026-12-03-29fac2",
+          "dateLine": "Draft of 3 December 2026.",
+          "date": "2026-12-03",
+          "sha256": "29fac2b4fc087376228915d510785822e5d45b4b9c1cd79b7e16be68519de757",
+          "path": "humankind.333.eco/outside-companies/2026-12-03-29fac2.md",
+          "operator": "Nhia Kou LLC",
+          "list": "a0b98401512ecbf89902257e14187b3ef229e1bdcd41159fe926675b7f7c785a",
+          "firstServed": "2026-12-03",
           "review": null
         }
       ]
