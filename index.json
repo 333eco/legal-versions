@@ -637,6 +637,16 @@
           "operator": null,
           "firstServed": "2026-12-02",
           "review": null
+        },
+        {
+          "id": "2026-12-03-10f55e",
+          "dateLine": "Draft of 3 December 2026.",
+          "date": "2026-12-03",
+          "sha256": "10f55ef19bf1c1649874f2380390d17f30a67573575fcd517ae843ad6e3359db",
+          "path": "operators/2026-12-03-10f55e.md",
+          "operator": null,
+          "firstServed": "2026-12-03",
+          "review": null
         }
       ]
     },
