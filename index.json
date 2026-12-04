@@ -647,6 +647,16 @@
           "operator": null,
           "firstServed": "2026-12-03",
           "review": null
+        },
+        {
+          "id": "2026-12-04-0e4381",
+          "dateLine": "Draft of 4 December 2026.",
+          "date": "2026-12-04",
+          "sha256": "0e4381e5cc9f33ee137fabbd491184e61ce26787679a9d5459ba37d3fadb8bb0",
+          "path": "operators/2026-12-04-0e4381.md",
+          "operator": null,
+          "firstServed": "2026-12-04",
+          "review": null
         }
       ]
     },
@@ -2538,6 +2548,61 @@
           "operator": "Thon Ly",
           "list": "f48259cb9b5fd2213cdaeb377f2c68c90702e75bd436ab74b018df4264b9744b",
           "firstServed": "2026-12-02",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "agreement.333.eco",
+      "body": "333.eco · shared services",
+      "doc": "terms",
+      "title": "Terms of use",
+      "versions": [
+        {
+          "id": "2026-12-04-8c73f7",
+          "dateLine": "Draft of 4 December 2026.",
+          "date": "2026-12-04",
+          "sha256": "8c73f75ac06949ee8842eee85d1407f4b496c80123d574d3ba68dff7c40a44a2",
+          "path": "agreement.333.eco/terms/2026-12-04-8c73f7.md",
+          "operator": "Nhia Kou LLC",
+          "firstServed": "2026-12-04",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "agreement.333.eco",
+      "body": "333.eco · shared services",
+      "doc": "privacy",
+      "title": "Privacy policy",
+      "versions": [
+        {
+          "id": "2026-12-04-1f555e",
+          "dateLine": "Draft of 4 December 2026.",
+          "date": "2026-12-04",
+          "sha256": "1f555e0fbd64696e4597a43a0c5506fd165a6a917d8f29739179c6bd96899ffa",
+          "path": "agreement.333.eco/privacy/2026-12-04-1f555e.md",
+          "operator": "Nhia Kou LLC",
+          "firstServed": "2026-12-04",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "agreement.333.eco",
+      "body": "333.eco · shared services",
+      "doc": "outside-companies",
+      "title": "Outside companies",
+      "versions": [
+        {
+          "id": "2026-12-04-328d01",
+          "dateLine": "Draft of 4 December 2026.",
+          "date": "2026-12-04",
+          "sha256": "328d01e3ad65a8c6fffc0b4e8754945f70033d9fe822c89a4a7b57c35456c239",
+          "path": "agreement.333.eco/outside-companies/2026-12-04-328d01.md",
+          "operator": "Nhia Kou LLC",
+          "list": "0776b1da9ba04a7a3f68ba51b58a25cdc7b69ba40e848e53a1a706b3e44b07e8",
+          "firstServed": "2026-12-04",
           "review": null
         }
       ]
