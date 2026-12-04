@@ -1163,6 +1163,16 @@
           "operator": "Nhia Kou LLC",
           "firstServed": "2026-12-03",
           "review": null
+        },
+        {
+          "id": "2026-12-03-10ed8c",
+          "dateLine": "Draft of 3 December 2026.",
+          "date": "2026-12-03",
+          "sha256": "10ed8cf90145cb81a3b4544bd7dae4ae82c4da7271e826f59003c3e7cdde163a",
+          "path": "login.333.eco/privacy/2026-12-03-10ed8c.md",
+          "operator": "Nhia Kou LLC",
+          "firstServed": "2026-12-03",
+          "review": null
         }
       ]
     },
@@ -1181,6 +1191,16 @@
           "operator": null,
           "firstServed": "2026-11-28",
           "review": null
+        },
+        {
+          "id": "2026-11-30-f8b438",
+          "dateLine": "Draft of 30 November 2026.",
+          "date": "2026-11-30",
+          "sha256": "f8b4389f97280681bafd9fe71e287dae2bc9f8282b2f320677f8619d4b45192f",
+          "path": "sign.333.eco/terms/2026-11-30-f8b438.md",
+          "operator": "Nhia Kou LLC",
+          "firstServed": "2026-12-03",
+          "review": null
         }
       ]
     },
@@ -1198,6 +1218,16 @@
           "path": "sign.333.eco/privacy/2026-11-28-2aa799.md",
           "operator": null,
           "firstServed": "2026-11-28",
+          "review": null
+        },
+        {
+          "id": "2026-12-03-a6ade0",
+          "dateLine": "Draft of 3 December 2026.",
+          "date": "2026-12-03",
+          "sha256": "a6ade0d0bcec35a96c9ba182fcad2a253be0ab0871863da1d038f1c0a6921cf5",
+          "path": "sign.333.eco/privacy/2026-12-03-a6ade0.md",
+          "operator": "Nhia Kou LLC",
+          "firstServed": "2026-12-03",
           "review": null
         }
       ]
