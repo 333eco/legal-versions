@@ -1401,6 +1401,16 @@
           "operator": "Nhia Kou LLC",
           "firstServed": "2026-11-30",
           "review": null
+        },
+        {
+          "id": "2026-12-04-e50e02",
+          "dateLine": "Draft of 4 December 2026.",
+          "date": "2026-12-04",
+          "sha256": "e50e02c612f645c5c6becf67de01f519de7fb5931e0c670dc0bbbb1852537d60",
+          "path": "explorer.333.eco/privacy/2026-12-04-e50e02.md",
+          "operator": "Nhia Kou LLC",
+          "firstServed": "2026-12-04",
+          "review": null
         }
       ]
     },
