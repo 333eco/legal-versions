@@ -1917,6 +1917,16 @@
           "operator": "Lucky Fate LLC",
           "firstServed": "2026-11-28",
           "review": null
+        },
+        {
+          "id": "2026-12-10-9ad030",
+          "dateLine": "Draft of 10 December 2026.",
+          "date": "2026-12-10",
+          "sha256": "9ad0309083a8b8eee9c44e77abb5b02d9568a828a5f88ebe0ef32a8e2d599c8c",
+          "path": "billing.thonly.com/terms/2026-12-10-9ad030.md",
+          "operator": "Lucky Fate LLC",
+          "firstServed": "2026-12-10",
+          "review": null
         }
       ]
     },
