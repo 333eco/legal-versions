@@ -2758,6 +2758,16 @@
           "operator": "Thon Ly",
           "firstServed": "2026-12-22",
           "review": null
+        },
+        {
+          "id": "2026-12-22-a6a7ac",
+          "dateLine": "Draft of 22 December 2026.",
+          "date": "2026-12-22",
+          "sha256": "a6a7ac44711788800a750e4a540322668091f2818ea69958f93da0ff834973c1",
+          "path": "thonly.net/privacy/2026-12-22-a6a7ac.md",
+          "operator": "Thon Ly",
+          "firstServed": "2026-12-22",
+          "review": null
         }
       ]
     },
