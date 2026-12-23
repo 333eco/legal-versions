@@ -677,6 +677,16 @@
           "operator": null,
           "firstServed": "2026-12-21",
           "review": null
+        },
+        {
+          "id": "2026-12-22-8d7d88",
+          "dateLine": "Draft of 22 December 2026.",
+          "date": "2026-12-22",
+          "sha256": "8d7d88ff0f9f7cd8bbe3f1f1992ea446ba5baa7611feca2ca9b0869ced0b413f",
+          "path": "operators/2026-12-22-8d7d88.md",
+          "operator": null,
+          "firstServed": "2026-12-22",
+          "review": null
         }
       ]
     },
@@ -2729,6 +2739,43 @@
           "operator": "Thon Ly",
           "list": "9ecb6e1ef76bbf6a3b3f50988987427c911b5cbae7e7153f001a4cf6b9ca3920",
           "firstServed": "2026-12-21",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "thonly.net",
+      "body": "THonly™",
+      "doc": "privacy",
+      "title": "Privacy policy",
+      "versions": [
+        {
+          "id": "2026-12-22-1a2cf5",
+          "dateLine": "Draft of 22 December 2026.",
+          "date": "2026-12-22",
+          "sha256": "1a2cf543f0b7388863d5732ca84824e6b51c9cd589ca7ccf1e38d48a6d94d8b1",
+          "path": "thonly.net/privacy/2026-12-22-1a2cf5.md",
+          "operator": "Thon Ly",
+          "firstServed": "2026-12-22",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "thonly.net",
+      "body": "THonly™",
+      "doc": "outside-companies",
+      "title": "Outside companies",
+      "versions": [
+        {
+          "id": "2026-12-22-1a4ffd",
+          "dateLine": "Draft of 22 December 2026.",
+          "date": "2026-12-22",
+          "sha256": "1a4ffd978db4e6e5885e64137fbe9d49b25244d41f47ec29aa0d77b08e1b21b1",
+          "path": "thonly.net/outside-companies/2026-12-22-1a4ffd.md",
+          "operator": "Thon Ly",
+          "list": "aad754689497eb19f8c9bcffcf3e8c300045822c1cd1e683291ad31982220b73",
+          "firstServed": "2026-12-22",
           "review": null
         }
       ]
