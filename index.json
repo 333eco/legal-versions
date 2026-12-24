@@ -697,6 +697,16 @@
           "operator": null,
           "firstServed": "2026-12-23",
           "review": null
+        },
+        {
+          "id": "2026-12-23-ba2829",
+          "dateLine": "Draft of 23 December 2026.",
+          "date": "2026-12-23",
+          "sha256": "ba282959c4e6781bcb87ed068183911fced3d5333ec3dc4689cd0a4820ad134a",
+          "path": "operators/2026-12-23-ba2829.md",
+          "operator": null,
+          "firstServed": "2026-12-23",
+          "review": null
         }
       ]
     },
@@ -2825,6 +2835,16 @@
           "operator": "Nhia Kou LLC",
           "firstServed": "2026-12-23",
           "review": null
+        },
+        {
+          "id": "2026-12-23-47f51a",
+          "dateLine": "Draft of 23 December 2026.",
+          "date": "2026-12-23",
+          "sha256": "47f51a704be107a9ce4d5b105a2b0ce1700b5fb8ae0200fef5b69faf5dbd08f8",
+          "path": "heartbank.me/privacy/2026-12-23-47f51a.md",
+          "operator": "Nhia Kou LLC",
+          "firstServed": "2026-12-23",
+          "review": null
         }
       ]
     },
@@ -2862,6 +2882,16 @@
           "operator": "Nhia Kou LLC",
           "firstServed": "2026-12-23",
           "review": null
+        },
+        {
+          "id": "2026-12-23-153041",
+          "dateLine": "Draft of 23 December 2026.",
+          "date": "2026-12-23",
+          "sha256": "153041d0534f4b368d99e47e3d8d3d2c21f80baf720b361cf2e846ca3c605f08",
+          "path": "heartbank.us/privacy/2026-12-23-153041.md",
+          "operator": "Nhia Kou LLC",
+          "firstServed": "2026-12-23",
+          "review": null
         }
       ]
     },
@@ -2879,6 +2909,80 @@
           "path": "heartbank.us/outside-companies/2026-12-23-bd0c97.md",
           "operator": "Nhia Kou LLC",
           "list": "417a0514dcdf668f264bd6ea4602806c3ed57035129d5b6139eda4488a3b7200",
+          "firstServed": "2026-12-23",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "music.thonly.org",
+      "body": "THonly™",
+      "doc": "privacy",
+      "title": "Privacy policy",
+      "versions": [
+        {
+          "id": "2026-12-23-1bce3f",
+          "dateLine": "Draft of 23 December 2026.",
+          "date": "2026-12-23",
+          "sha256": "1bce3fc24881ecd93ae60a3f1ce34f3c1a910cffa394e08572edc1d39c6f909e",
+          "path": "music.thonly.org/privacy/2026-12-23-1bce3f.md",
+          "operator": "Thon Ly",
+          "firstServed": "2026-12-23",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "music.thonly.org",
+      "body": "THonly™",
+      "doc": "outside-companies",
+      "title": "Outside companies",
+      "versions": [
+        {
+          "id": "2026-12-23-40bf5f",
+          "dateLine": "Draft of 23 December 2026.",
+          "date": "2026-12-23",
+          "sha256": "40bf5f3cd06cb5253c22dd7ae002d46bf16a1211f067cd014de3c5cb0a2435c6",
+          "path": "music.thonly.org/outside-companies/2026-12-23-40bf5f.md",
+          "operator": "Thon Ly",
+          "list": "242fa7c2c600c3bcf3b07aec559a0ce8b859678ec4df106736df891d9fb7ad48",
+          "firstServed": "2026-12-23",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "goldenage.thonly.org",
+      "body": "THonly™",
+      "doc": "privacy",
+      "title": "Privacy policy",
+      "versions": [
+        {
+          "id": "2026-12-23-4e186e",
+          "dateLine": "Draft of 23 December 2026.",
+          "date": "2026-12-23",
+          "sha256": "4e186e65f54f34c2c97e7925f2a883c62bf1897d5c99b55ed97eac0a01a2218b",
+          "path": "goldenage.thonly.org/privacy/2026-12-23-4e186e.md",
+          "operator": "Thon Ly",
+          "firstServed": "2026-12-23",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "goldenage.thonly.org",
+      "body": "THonly™",
+      "doc": "outside-companies",
+      "title": "Outside companies",
+      "versions": [
+        {
+          "id": "2026-12-23-e9a7da",
+          "dateLine": "Draft of 23 December 2026.",
+          "date": "2026-12-23",
+          "sha256": "e9a7dae3eae65ac5936c707f9b29c2e8c731f080cb2431f5187fc6705ec02610",
+          "path": "goldenage.thonly.org/outside-companies/2026-12-23-e9a7da.md",
+          "operator": "Thon Ly",
+          "list": "cdb97aabf7f98b6fafe6da4814fab2dcabb6a074c8ae3a3e8369ebad10a3a459",
           "firstServed": "2026-12-23",
           "review": null
         }
