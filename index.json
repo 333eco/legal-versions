@@ -707,6 +707,16 @@
           "operator": null,
           "firstServed": "2026-12-23",
           "review": null
+        },
+        {
+          "id": "2026-12-23-0e938b",
+          "dateLine": "Draft of 23 December 2026.",
+          "date": "2026-12-23",
+          "sha256": "0e938b52f5b583482d1d6d0d08750e985fe7e87cff35cd09ca929bae6962a3b1",
+          "path": "operators/2026-12-23-0e938b.md",
+          "operator": null,
+          "firstServed": "2026-12-23",
+          "review": null
         }
       ]
     },
@@ -2983,6 +2993,43 @@
           "path": "goldenage.thonly.org/outside-companies/2026-12-23-e9a7da.md",
           "operator": "Thon Ly",
           "list": "cdb97aabf7f98b6fafe6da4814fab2dcabb6a074c8ae3a3e8369ebad10a3a459",
+          "firstServed": "2026-12-23",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "corpus.333.eco",
+      "body": "THonly™",
+      "doc": "privacy",
+      "title": "Privacy policy",
+      "versions": [
+        {
+          "id": "2026-12-23-8c9518",
+          "dateLine": "Draft of 23 December 2026.",
+          "date": "2026-12-23",
+          "sha256": "8c951846377c3079cc01a90323cce3ac2166ef50d0891545222915432c74cc75",
+          "path": "corpus.333.eco/privacy/2026-12-23-8c9518.md",
+          "operator": "Thon Ly",
+          "firstServed": "2026-12-23",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "corpus.333.eco",
+      "body": "THonly™",
+      "doc": "outside-companies",
+      "title": "Outside companies",
+      "versions": [
+        {
+          "id": "2026-12-23-239d22",
+          "dateLine": "Draft of 23 December 2026.",
+          "date": "2026-12-23",
+          "sha256": "239d2222194e95b16727f0999a0d95196bc040ea1e418c1b36df0780862da82b",
+          "path": "corpus.333.eco/outside-companies/2026-12-23-239d22.md",
+          "operator": "Thon Ly",
+          "list": "785909c81480a008f58a7e7dc3298bec789dac10c5a213a7caaec0f9022a600f",
           "firstServed": "2026-12-23",
           "review": null
         }
