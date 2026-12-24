@@ -3013,6 +3013,16 @@
           "operator": "Thon Ly",
           "firstServed": "2026-12-23",
           "review": null
+        },
+        {
+          "id": "2026-12-24-6f91c9",
+          "dateLine": "Draft of 24 December 2026.",
+          "date": "2026-12-24",
+          "sha256": "6f91c9e610cc68297e5a71c333389e49952ec13e095ff032800e29286609c93c",
+          "path": "corpus.333.eco/privacy/2026-12-24-6f91c9.md",
+          "operator": "Thon Ly",
+          "firstServed": "2026-12-24",
+          "review": null
         }
       ]
     },
