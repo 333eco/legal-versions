@@ -1875,6 +1875,16 @@
           "operator": "Nhia Kou LLC",
           "firstServed": "2026-12-01",
           "review": null
+        },
+        {
+          "id": "2026-12-08-d132db",
+          "dateLine": "Draft of 8 December 2026.",
+          "date": "2026-12-08",
+          "sha256": "d132dbdb292df84748024e6b6ec83bae0a11e2beaed221c9fd33069eb41ec0eb",
+          "path": "seysays.org/terms/2026-12-08-d132db.md",
+          "operator": "Nhia Kou LLC",
+          "firstServed": "2026-12-24",
+          "review": null
         }
       ]
     },
@@ -1902,6 +1912,16 @@
           "path": "seysays.org/privacy/2026-11-30-3c9e7b.md",
           "operator": "Nhia Kou LLC",
           "firstServed": "2026-12-01",
+          "review": null
+        },
+        {
+          "id": "2026-12-08-7d7422",
+          "dateLine": "Draft of 8 December 2026.",
+          "date": "2026-12-08",
+          "sha256": "7d742294d982ed10f8499a385f569d7782b8abebbc97006cb6ae69cc248174da",
+          "path": "seysays.org/privacy/2026-12-08-7d7422.md",
+          "operator": "Nhia Kou LLC",
+          "firstServed": "2026-12-24",
           "review": null
         }
       ]
@@ -1931,6 +1951,16 @@
           "operator": "Nhia Kou LLC",
           "firstServed": "2026-12-01",
           "review": null
+        },
+        {
+          "id": "2026-12-08-a460d5",
+          "dateLine": "Draft of 8 December 2026.",
+          "date": "2026-12-08",
+          "sha256": "a460d58bb6a3bd3cf8524a25620e5b2caa28c115b5e3d1e51fe5bc76aa18ad54",
+          "path": "playsey.app/terms/2026-12-08-a460d5.md",
+          "operator": "Nhia Kou LLC",
+          "firstServed": "2026-12-24",
+          "review": null
         }
       ]
     },
@@ -1958,6 +1988,16 @@
           "path": "playsey.app/privacy/2026-11-30-74653c.md",
           "operator": "Nhia Kou LLC",
           "firstServed": "2026-12-01",
+          "review": null
+        },
+        {
+          "id": "2026-12-08-f0c77e",
+          "dateLine": "Draft of 8 December 2026.",
+          "date": "2026-12-08",
+          "sha256": "f0c77e8af96c5ad3e746b12f5cddd5524437420de2c55215acb6d3fa5cfbae2d",
+          "path": "playsey.app/privacy/2026-12-08-f0c77e.md",
+          "operator": "Nhia Kou LLC",
+          "firstServed": "2026-12-24",
           "review": null
         }
       ]
