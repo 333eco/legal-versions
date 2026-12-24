@@ -717,6 +717,16 @@
           "operator": null,
           "firstServed": "2026-12-23",
           "review": null
+        },
+        {
+          "id": "2026-12-24-aeff1c",
+          "dateLine": "Draft of 24 December 2026.",
+          "date": "2026-12-24",
+          "sha256": "aeff1c244c2c506ea3324e123a6dc7dd01f46bc6bc0ded444cb4b3b5982a64cf",
+          "path": "operators/2026-12-24-aeff1c.md",
+          "operator": null,
+          "firstServed": "2026-12-24",
+          "review": null
         }
       ]
     },
@@ -3081,6 +3091,43 @@
           "operator": "Thon Ly",
           "list": "785909c81480a008f58a7e7dc3298bec789dac10c5a213a7caaec0f9022a600f",
           "firstServed": "2026-12-23",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "audiobook.siliconwat.com",
+      "body": "Silicon Wat ℠",
+      "doc": "privacy",
+      "title": "Privacy policy",
+      "versions": [
+        {
+          "id": "2026-12-24-6aa518",
+          "dateLine": "Draft of 24 December 2026.",
+          "date": "2026-12-24",
+          "sha256": "6aa518929c42df53c91cf92c79814ba2efa9a9d2a5060346e6f2924e253a9fd8",
+          "path": "audiobook.siliconwat.com/privacy/2026-12-24-6aa518.md",
+          "operator": "Thon Ly",
+          "firstServed": "2026-12-24",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "audiobook.siliconwat.com",
+      "body": "Silicon Wat ℠",
+      "doc": "outside-companies",
+      "title": "Outside companies",
+      "versions": [
+        {
+          "id": "2026-12-24-26b2a4",
+          "dateLine": "Draft of 24 December 2026.",
+          "date": "2026-12-24",
+          "sha256": "26b2a48524d10009c52b55cd168b32d2ac40723aec2994b693c68a056a87e23c",
+          "path": "audiobook.siliconwat.com/outside-companies/2026-12-24-26b2a4.md",
+          "operator": "Thon Ly",
+          "list": "8f1dd114a868e4e04d5e9278631fb5e54abef228e98844eb9fbc192329b6546d",
+          "firstServed": "2026-12-24",
           "review": null
         }
       ]
