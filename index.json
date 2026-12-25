@@ -727,6 +727,16 @@
           "operator": null,
           "firstServed": "2026-12-24",
           "review": null
+        },
+        {
+          "id": "2026-12-25-40892f",
+          "dateLine": "Draft of 25 December 2026.",
+          "date": "2026-12-25",
+          "sha256": "40892f5363a5df43421bb304b50cb0cba53bc15bbe2b7825aa17eab874265c02",
+          "path": "operators/2026-12-25-40892f.md",
+          "operator": null,
+          "firstServed": "2026-12-25",
+          "review": null
         }
       ]
     },
