@@ -3195,6 +3195,16 @@
           "operator": "Nhia Kou LLC",
           "firstServed": "2026-12-25",
           "review": null
+        },
+        {
+          "id": "2026-12-25-c88d45",
+          "dateLine": "Draft of 25 December 2026.",
+          "date": "2026-12-25",
+          "sha256": "c88d45b07a78b89d9135e24df3a3fa0cd7cbfeb8470502e00d6d1f198a1460b2",
+          "path": "thank.heartbank.com/privacy/2026-12-25-c88d45.md",
+          "operator": "Nhia Kou LLC",
+          "firstServed": "2026-12-25",
+          "review": null
         }
       ]
     },
@@ -3232,6 +3242,17 @@
           "list": "8b1638240b3d6dfab360e39278d141688cbd590d678baacf8073cc72257e4dcd",
           "firstServed": "2026-12-25",
           "review": null
+        },
+        {
+          "id": "2026-12-25-8a49fc",
+          "dateLine": "Draft of 25 December 2026.",
+          "date": "2026-12-25",
+          "sha256": "8a49fc5007e9c15df7c955a76f40017d31d1d85af92fd2358ef727c8b9068a17",
+          "path": "thank.heartbank.com/outside-companies/2026-12-25-8a49fc.md",
+          "operator": "Nhia Kou LLC",
+          "list": "9ba4b11a37f48eb7920cc00974c3c09dc9bd4cb88bab74a5c12755ed1c82d75f",
+          "firstServed": "2026-12-25",
+          "review": null
         }
       ]
     },
@@ -3265,6 +3286,16 @@
           "date": "2026-12-25",
           "sha256": "19dd74176812d0fc182df10437aa1040e94d56fc32fb49ac01d14c9f4bc70b32",
           "path": "heartbank.com/privacy/2026-12-25-19dd74.md",
+          "operator": "Nhia Kou LLC",
+          "firstServed": "2026-12-25",
+          "review": null
+        },
+        {
+          "id": "2026-12-25-95763c",
+          "dateLine": "Draft of 25 December 2026.",
+          "date": "2026-12-25",
+          "sha256": "95763cb822512d588eaed72319df4dc860a0c08a93a8e746d67d82b2a9516bb6",
+          "path": "heartbank.com/privacy/2026-12-25-95763c.md",
           "operator": "Nhia Kou LLC",
           "firstServed": "2026-12-25",
           "review": null
