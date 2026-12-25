@@ -3177,6 +3177,16 @@
           "operator": "Nhia Kou LLC",
           "firstServed": "2026-12-25",
           "review": null
+        },
+        {
+          "id": "2026-12-25-13004b",
+          "dateLine": "Draft of 25 December 2026.",
+          "date": "2026-12-25",
+          "sha256": "13004b132f48a359f1b4fb7f26f6d4ffe9d4eb3c7cd68b38b99ca00619a941e0",
+          "path": "thank.heartbank.com/terms/2026-12-25-13004b.md",
+          "operator": "Nhia Kou LLC",
+          "firstServed": "2026-12-25",
+          "review": null
         }
       ]
     },
@@ -3202,6 +3212,16 @@
           "date": "2026-12-25",
           "sha256": "c88d45b07a78b89d9135e24df3a3fa0cd7cbfeb8470502e00d6d1f198a1460b2",
           "path": "thank.heartbank.com/privacy/2026-12-25-c88d45.md",
+          "operator": "Nhia Kou LLC",
+          "firstServed": "2026-12-25",
+          "review": null
+        },
+        {
+          "id": "2026-12-25-6e04dc",
+          "dateLine": "Draft of 25 December 2026.",
+          "date": "2026-12-25",
+          "sha256": "6e04dc397b6ea1e766d68031dabf60fd05706a9cb631a28a120ebbf5c061af3d",
+          "path": "thank.heartbank.com/privacy/2026-12-25-6e04dc.md",
           "operator": "Nhia Kou LLC",
           "firstServed": "2026-12-25",
           "review": null
@@ -3251,6 +3271,17 @@
           "path": "thank.heartbank.com/outside-companies/2026-12-25-8a49fc.md",
           "operator": "Nhia Kou LLC",
           "list": "9ba4b11a37f48eb7920cc00974c3c09dc9bd4cb88bab74a5c12755ed1c82d75f",
+          "firstServed": "2026-12-25",
+          "review": null
+        },
+        {
+          "id": "2026-12-25-ee99d1",
+          "dateLine": "Draft of 25 December 2026.",
+          "date": "2026-12-25",
+          "sha256": "ee99d16726ca1efdeb38399524c623818fa55eaaa16ed0e9407047bf2d9933b9",
+          "path": "thank.heartbank.com/outside-companies/2026-12-25-ee99d1.md",
+          "operator": "Nhia Kou LLC",
+          "list": "8ab13ce5e8cf71c1d9752ac433a39cd65f1761d38a99a8d5be13113d4189ee4c",
           "firstServed": "2026-12-25",
           "review": null
         }
