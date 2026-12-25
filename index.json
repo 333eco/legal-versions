@@ -737,6 +737,16 @@
           "operator": null,
           "firstServed": "2026-12-25",
           "review": null
+        },
+        {
+          "id": "2026-12-25-4ea096",
+          "dateLine": "Draft of 25 December 2026.",
+          "date": "2026-12-25",
+          "sha256": "4ea0965d3c0511fc054e28a39666197d8c1ecd1f1fcceffd16c61518800cfcf4",
+          "path": "operators/2026-12-25-4ea096.md",
+          "operator": null,
+          "firstServed": "2026-12-25",
+          "review": null
         }
       ]
     },
@@ -3220,6 +3230,61 @@
           "path": "thank.heartbank.com/outside-companies/2026-12-25-90b32d.md",
           "operator": "Nhia Kou LLC",
           "list": "8b1638240b3d6dfab360e39278d141688cbd590d678baacf8073cc72257e4dcd",
+          "firstServed": "2026-12-25",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "heartbank.com",
+      "body": "HeartBank®",
+      "doc": "terms",
+      "title": "Terms of use",
+      "versions": [
+        {
+          "id": "2026-12-25-52f7c0",
+          "dateLine": "Draft of 25 December 2026.",
+          "date": "2026-12-25",
+          "sha256": "52f7c00e4a206949043cafe2ca1254222ecb749f0697acd9c2153a4b207ed322",
+          "path": "heartbank.com/terms/2026-12-25-52f7c0.md",
+          "operator": "Nhia Kou LLC",
+          "firstServed": "2026-12-25",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "heartbank.com",
+      "body": "HeartBank®",
+      "doc": "privacy",
+      "title": "Privacy policy",
+      "versions": [
+        {
+          "id": "2026-12-25-19dd74",
+          "dateLine": "Draft of 25 December 2026.",
+          "date": "2026-12-25",
+          "sha256": "19dd74176812d0fc182df10437aa1040e94d56fc32fb49ac01d14c9f4bc70b32",
+          "path": "heartbank.com/privacy/2026-12-25-19dd74.md",
+          "operator": "Nhia Kou LLC",
+          "firstServed": "2026-12-25",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "heartbank.com",
+      "body": "HeartBank®",
+      "doc": "outside-companies",
+      "title": "Outside companies",
+      "versions": [
+        {
+          "id": "2026-12-25-2451b8",
+          "dateLine": "Draft of 25 December 2026.",
+          "date": "2026-12-25",
+          "sha256": "2451b81ad2808337af7cbabd40253060b57f72e1dc6f68326706231d89340f6a",
+          "path": "heartbank.com/outside-companies/2026-12-25-2451b8.md",
+          "operator": "Nhia Kou LLC",
+          "list": "d489bba6b5541749555bfba5e346ad6ea36d2e77fae182f43b4dc811050b1150",
           "firstServed": "2026-12-25",
           "review": null
         }
