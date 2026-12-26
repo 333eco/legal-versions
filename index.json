@@ -1313,6 +1313,16 @@
           "operator": "Nhia Kou LLC",
           "firstServed": "2026-12-04",
           "review": null
+        },
+        {
+          "id": "2026-12-26-67376a",
+          "dateLine": "Draft of 26 December 2026.",
+          "date": "2026-12-26",
+          "sha256": "67376a9827ffc5fac97ec8382727655b1078a1f57d7330d925eb84a81077b4a1",
+          "path": "login.333.eco/privacy/2026-12-26-67376a.md",
+          "operator": "Nhia Kou LLC",
+          "firstServed": "2026-12-26",
+          "review": null
         }
       ]
     },
@@ -2074,6 +2084,16 @@
           "path": "billing.thonly.com/privacy/2026-11-28-6e8397.md",
           "operator": "Lucky Fate LLC",
           "firstServed": "2026-11-28",
+          "review": null
+        },
+        {
+          "id": "2026-12-26-e7b042",
+          "dateLine": "Draft of 26 December 2026.",
+          "date": "2026-12-26",
+          "sha256": "e7b042eb69f828844a46575e2aecda1cdcdb696501f7c7e6f06e3970cd330106",
+          "path": "billing.thonly.com/privacy/2026-12-26-e7b042.md",
+          "operator": "Lucky Fate LLC",
+          "firstServed": "2026-12-26",
           "review": null
         }
       ]
