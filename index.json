@@ -747,6 +747,16 @@
           "operator": null,
           "firstServed": "2026-12-25",
           "review": null
+        },
+        {
+          "id": "2026-12-27-19dfc3",
+          "dateLine": "Draft of 27 December 2026.",
+          "date": "2026-12-27",
+          "sha256": "19dfc3903c870b1d7a58e54c47e8cddeff6cb66e1167134f73784b4f86227d91",
+          "path": "operators/2026-12-27-19dfc3.md",
+          "operator": null,
+          "firstServed": "2026-12-27",
+          "review": null
         }
       ]
     },
@@ -3429,6 +3439,43 @@
           "operator": "Nhia Kou LLC",
           "list": "d489bba6b5541749555bfba5e346ad6ea36d2e77fae182f43b4dc811050b1150",
           "firstServed": "2026-12-25",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "buddha.siliconwat.com",
+      "body": "Silicon Wat ℠",
+      "doc": "privacy",
+      "title": "Privacy policy",
+      "versions": [
+        {
+          "id": "2026-12-27-0a43a9",
+          "dateLine": "Draft of 27 December 2026.",
+          "date": "2026-12-27",
+          "sha256": "0a43a9759a5b2f433b59790eff2ffd244d45258c7deaed65725ace21e90d4082",
+          "path": "buddha.siliconwat.com/privacy/2026-12-27-0a43a9.md",
+          "operator": "Thon Ly",
+          "firstServed": "2026-12-27",
+          "review": null
+        }
+      ]
+    },
+    {
+      "host": "buddha.siliconwat.com",
+      "body": "Silicon Wat ℠",
+      "doc": "outside-companies",
+      "title": "Outside companies",
+      "versions": [
+        {
+          "id": "2026-12-27-3d5efa",
+          "dateLine": "Draft of 27 December 2026.",
+          "date": "2026-12-27",
+          "sha256": "3d5efae2c1d5d434cb1dbce18161260676cf0c16c09277aa4d5bb2c3045968ef",
+          "path": "buddha.siliconwat.com/outside-companies/2026-12-27-3d5efa.md",
+          "operator": "Thon Ly",
+          "list": "af279e869178befc131064ccc2df378b5693147644095fcfd259a1b56240be9a",
+          "firstServed": "2026-12-27",
           "review": null
         }
       ]
