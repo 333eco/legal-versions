@@ -3247,6 +3247,16 @@
           "operator": "Nhia Kou LLC",
           "firstServed": "2026-12-30",
           "review": null
+        },
+        {
+          "id": "2026-12-30-dce70f",
+          "dateLine": "Draft of 30 December 2026.",
+          "date": "2026-12-30",
+          "sha256": "dce70f9383dc9fe2110659d44c83d29d3e2a8a15fe9846df7c3a9581221ec977",
+          "path": "thank.heartbank.com/terms/2026-12-30-dce70f.md",
+          "operator": "Nhia Kou LLC",
+          "firstServed": "2026-12-30",
+          "review": null
         }
       ]
     },
@@ -3322,6 +3332,16 @@
           "date": "2026-12-30",
           "sha256": "69a271fe6f5bc87c1d914a929c8534a679c445e4c2965e8a8e01add93bfd1834",
           "path": "thank.heartbank.com/privacy/2026-12-30-69a271.md",
+          "operator": "Nhia Kou LLC",
+          "firstServed": "2026-12-30",
+          "review": null
+        },
+        {
+          "id": "2026-12-30-216a7e",
+          "dateLine": "Draft of 30 December 2026.",
+          "date": "2026-12-30",
+          "sha256": "216a7eeee9abbbcc6ef8454af8b8df3e3bc7891a43ea1b8fcf0714784a55034c",
+          "path": "thank.heartbank.com/privacy/2026-12-30-216a7e.md",
           "operator": "Nhia Kou LLC",
           "firstServed": "2026-12-30",
           "review": null
